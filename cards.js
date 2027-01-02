@@ -24187,7 +24187,7 @@ export const cards = [
   {
     "name": "Quidditch Stadium",
     "Legality": "legal",
-    "cost": "5",
+    "cost": "4",
     "lesson": [
       "Quidditch"
     ],
