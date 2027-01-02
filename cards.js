@@ -20311,7 +20311,7 @@ export const cards = [
   {
     "name": "Constant Vigilance",
     "Legality": "legal",
-    "cost": 9,
+    "cost": 7,
     "lesson": [
       "Transfiguration"
     ],
