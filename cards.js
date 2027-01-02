@@ -25820,7 +25820,7 @@ export const cards = [
     "imgSrc": "FollowedByCho.png"
   },
   {
-    "name": "Harry vs Draco",
+    "name": "Harry versus Draco",
     "Legality": "legal",
     "draftValue": 2,
     "cost": "4",
@@ -25840,7 +25840,7 @@ export const cards = [
     "rarity": "Common",
     "rulings": [],
     "horizontal": false,
-    "imgSrc": "HarryVsDraco.png"
+    "imgSrc": "HarryVersusDraco.png"
   },
   {
     "name": "Lockhart's Cupids",
