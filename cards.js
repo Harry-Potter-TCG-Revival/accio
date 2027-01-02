@@ -26169,7 +26169,7 @@ export const cards = [
     "name": "Hogwarts Library",
     "Legality": "legal",
     "draftValue": 5,
-    "cost": "5",
+    "cost": "4",
     "lesson": [
       "Charms"
     ],
